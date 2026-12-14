@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "nombre": "Remera Oversize Hombre Algodón Peinado 24/1 Premium Lisa",
+    "precio": 9662,
+    "talles": ["S"],
+    "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_887807-MLA107902804612_032026-F.webp"
+  },
+  {
+    "id": 2,
+    "nombre": "Remera Oversize Crew of Warriors",
+    "precio": 18500,
+    "talles": ["S", "M", "L", "XL"],
+    "imagen": "https://mitiendanube.com"
+  }
+]

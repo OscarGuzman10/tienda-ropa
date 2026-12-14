@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Tienda de Ropa</title>
+  <link href="https://jsdelivr.net" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-light">
+
+  <nav class="navbar navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">MI MARCA</a>
+      <button class="btn btn-outline-light" data-bs-toggle="offcanvas" data-bs-target="#carritoPanel">
+        Carrito (<span id="contador-carrito">0</span>)
+      </button>
+    </div>
+  </nav>
+
+  <main class="container my-4">
+    <h1 class="h4 mb-4">Nueva Colección</h1>
+    <div id="catalogo" class="row g-3"></div>
+  </main>
+
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="carritoPanel">
+    <div class="offcanvas-header border-bottom">
+      <h5 class="offcanvas-title">Tu Pedido</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+      <div id="lista-carrito" class="flex-grow-1"></div>
+      <div class="border-top pt-3 mt-3">
+        <div class="d-flex justify-content-between fw-bold fs-5 mb-3">
+          <span>Total:</span>
+          <span id="total-carrito">$0</span>
+        </div>
+        <button id="btn-whatsapp" class="btn btn-success w-100 fw-bold">
+          Finalizar pedido por WhatsApp
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://jsdelivr.net"></script>
+  <script src="app.js"></script>
+</body>
+</html>
